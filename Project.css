@@ -1,0 +1,406 @@
+.mid {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 4%;
+    margin-right: 0;
+    padding-right: 0;
+}
+
+.text {
+    padding: 80px 110px;
+    width: 50%;
+    font-size: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pic {
+    width: 50%;
+}
+
+.pic img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom-left-radius: 10px;
+}
+
+.członkowie_button {
+    background-color: #0066ff;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    border-radius: 50px;
+    z-index: 1;
+    position: relative;
+    margin-top: 20px;
+    width: 50%;
+}
+
+.kropki {
+    z-index: 0;
+    position: relative;
+    top: 5.5%;
+    right: 10%;
+    max-width: 100%;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.tekst {
+    font-size: 20px;
+    padding: 0px 40px;
+    width: 40%;
+    text-align: left;
+    margin-top: 5%;
+}
+
+.loga {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    width: 60%;
+    margin-top: 5%;
+}
+
+.loga div img {
+    max-width: 120px;
+    height: auto;
+}
+
+.air, .uber, .google, .amazon {
+    margin-right: 0px;
+}
+
+.gridy{
+    margin-top: 30%;  
+    margin-bottom: 32%;  
+}
+.lewo{
+    font-size:17px;
+    width: 100%;
+    text-align: left;
+    padding-left: 110px;
+    z-index: 3;
+    position: relative;
+}
+
+
+.prawo img {
+    width: 78%;
+    z-index: 2;
+    position: absolute;
+    top: 170%;
+    left: 25.3%
+}
+
+.prawo_box1 {
+    z-index: 3;
+    position: absolute;
+    top: 162%;
+    left: 43%;
+    width: 310px;
+    height: 390px;
+    background-color: white;
+    border-radius: 40px;
+    padding: 40px 0px;
+    text-align: center;
+    box-shadow: 0px 0px 1px rgba(197,200,196);
+}
+.prawo_box2 {
+    z-index: 3;
+    position: absolute;
+    top: 152%;
+    left: 68%;
+    width: 310px;
+    height: 390px;
+    background-color: white;
+    border-radius: 40px;
+    padding: 40px 0px;
+    text-align: center;
+    box-shadow: 0px 0px 1px rgba(197,200,196);
+}
+
+.prawo_box3 {
+    z-index: 3;
+    position: absolute;
+    top: 227%;
+    left: 43%;
+    width: 310px;
+    height: 390px;
+    background-color: white;
+    border-radius: 40px;
+    padding: 40px 0px;
+    text-align: center;
+    box-shadow: 0px 0px 1px rgba(197,200,196);
+}
+
+.prawo_box4 {
+    z-index: 3;
+    position: absolute;
+    top: 217%;
+    left: 68%;
+    width: 310px;
+    height: 390px;
+    background-color: white;
+    border-radius: 40px;
+    padding: 40px 0px;
+    text-align: center;
+    box-shadow: 0px 0px 1px rgba(197,200,196);
+}
+
+.zdjęcie {
+    padding-bottom: 40px;
+}
+.zdjęcie1 {
+    z-index: 4;
+    position: absolute;
+    top: 17.5%;
+    left: 38%;
+}
+
+.pic3 {
+    z-index: 1;
+    position: absolute;
+    top: 261%;
+    left: 83%;
+}
+
+.lewo_rec {
+    z-index: 1;
+    position: absolute;
+    top: 207%;
+    left: 5%;
+}
+
+.lewo_kropki {
+    z-index: 1;
+    position: absolute;
+    left: 7.5%;
+    top: 252%;
+}
+
+.last {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  position: relative;
+}
+
+.image-container {
+  position: relative;
+  z-index: 2;
+  width: 55%;
+  padding-left: 25px;
+}
+
+.image-container img {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+}
+
+.movie,
+.movie1 {
+  position: absolute;
+  z-index: 3;
+  top: 45%;
+  left: 49%;
+  transform: translate(-50%, -50%);
+}
+
+.movie1 img {
+    width: 60px;
+    height: 60px;
+}
+.movie img {
+  width: 80px;
+  height: 80px;
+}
+
+
+.con {
+  width: 40%;
+  font-size: 16px;
+}
+
+.pic2 {
+  position: absolute;
+  z-index: 1;
+  max-width: 129px;
+  max-height: 129px;
+  top: 70%;
+  left: 46%;
+}
+
+
+@media (max-width: 1200px) {
+    .text, .pic {
+        width: 100vh;
+        padding: 20px;
+        text-align: center;
+        font-size: 11px;
+    }
+
+    .text h1, .text p {
+        text-align: center;
+    }
+
+    .członkowie_button {
+        position: static;
+        margin: 20px;
+        width: 50%;
+    }
+
+    .kropki {
+        display: none;
+    }
+
+    .pic img {
+        border-bottom-left-radius: 0;
+    }
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 30px 10px;
+    }
+
+    .tekst {
+        width: 100%;
+        padding: 0 20px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .loga {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .loga div {
+        flex: 1 1 40%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .loga img {
+        max-width: 100px;
+        height: auto;
+    }
+
+  .gridy {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 50px 20px;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .lewo {
+    width: 100%;
+    padding: 0;
+    text-align: center;
+  }
+
+  .prawo {
+    display: flex;
+    justify-content: center;
+  }
+
+  .prawo img {
+    position: static;
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .lewo_rec,
+  .lewo_kropki,
+  .pic3 {
+    display: none;
+  }
+
+  .prawo_box1,
+  .prawo_box2,
+  .prawo_box3,
+  .prawo_box4 {
+    position: static;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 10px auto;
+    padding: 30px 20px;
+    border-radius: 30px;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0px 2px 10px rgba(197,200,196,0.3);
+  }
+
+  .cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    justify-content: center;
+    margin: 50px 20px;
+  }
+
+.prawo_box1 .zdjęcie1,
+.prawo_box2 .zdjęcie1,
+.prawo_box3 .zdjęcie1,
+.prawo_box4 .zdjęcie1 {
+  position: relative;
+  display: block;
+  margin: 0 auto 30px;
+  border-radius: 20px;
+  width: 80px;
+  height: 80px;
+  top: 50%;
+  margin-right: 250px;
+}
+
+.prawo_box1 .zdjęcie,
+.prawo_box2 .zdjęcie,
+.prawo_box3 .zdjęcie,
+.prawo_box4 .zdjęcie {
+display: none;
+}
+
+    .movie img{
+    width: 45px;
+    height: 45px;
+  }
+  .movie1 img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .con h1 {
+    font-size: 24px;
+  }
+
+  .con p {
+    font-size: 14px;
+  }
+
+    .pic2 {
+        display: none;
+    }
+}
